@@ -1,0 +1,33 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "description": "learning react stuff",
+  "homepage": "https://github.com/AmritSoftprodigy/learn-react#readme",
+  "bugs": {
+    "url": "https://github.com/AmritSoftprodigy/learn-react/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AmritSoftprodigy/learn-react.git"
+  },
+  "license": "ISC",
+  "author": "Amrit",
+  "type": "module",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "gsap": "^3.14.2",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-router": "^6.30.3",
+    "react-router-dom": "^6.30.3",
+    "socket.io-client": "^4.8.3",
+    "three": "^0.183.2"
+  }
+}
